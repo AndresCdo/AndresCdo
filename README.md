@@ -1,29 +1,35 @@
 # Andrés Felipe Caicedo
 
-**Full-stack & DevOps engineer** · Colombia (remote) · Computer Science student at Universidad Nacional de Colombia (Manizales)
+**Full-stack & DevOps engineer** · Colombia (GMT-5), remote · Spanish and English (C1)
+
+[Portfolio](https://andrescdo.github.io/) · [Resume](https://andrescdo.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/andrescdo/)
+
+**Available now for remote DevOps, platform and full-stack roles.**
 
 ## What I'm working on
 
-Since February 2025 I'm the main contributor to the open-source `containerised` branch of [StarExec](https://github.com/StarExecMiami/StarExec), a web platform for benchmarking automated theorem proving systems (Java, Tomcat, MariaDB).
+Since February 2025 I'm the main contributor to the `containerised` branch of [StarExec](https://github.com/StarExecMiami/StarExec/tree/containerised), a Java web platform for benchmarking automated theorem proving systems. That is 2,200+ commits and [300+ merged pull requests](https://github.com/StarExecMiami/StarExec/pulls?q=is%3Apr+is%3Amerged+author%3AAndresCdo).
 
-- Docker/Podman packaging and build-pipeline fixes
-- End-to-end CI with GitHub Actions
-- Modernization of the web stack: Tomcat 9, DataTables 2, Sass modules, upload hardening
-- 2,000+ commits and 300+ pull requests ([see my PRs](https://github.com/StarExecMiami/StarExec/pulls?q=is%3Apr+author%3AAndresCdo))
+- **Releases:** GitHub Actions pipeline with a staging smoke test, manual approval, database backup and automatic rollback
+- **Packaging:** Docker, Podman and Helm for a legacy Tomcat application
+- **Security:** private upload staging, CSRF checks and output encoding
+- **Data:** streaming MariaDB-to-PostgreSQL staging ETL that covers 61 tables
+
+[Read the case study](https://andrescdo.github.io/projects/starexec/)
 
 I build with AI coding agents, and every change goes through human review, tests and CI before it merges.
 
-## Stack
-
-Java · Python · Bash · Docker · Kubernetes · Ansible · Terraform · GitHub Actions · Jenkins · Linux · GCP · Nginx
-
 ## Selected projects
 
-- [kan-rust](https://github.com/AndresCdo/kan-rust): correctness-first Rust implementation of Kolmogorov-Arnold Networks, with tests and CI
-- [PhysAI](https://github.com/AndresCdo/PhysAI): open-source project that uses machine learning to generate and test physical equations
-- [ansible-provisioning-kit](https://github.com/AndresCdo/ansible-provisioning-kit): Ansible playbook that automates the setup of cloud tooling (Docker, Google Cloud SDK, Terraform)
-- [gcp-k8s-automation](https://github.com/AndresCdo/gcp-k8s-automation): Kubernetes and Docker setup on GCP with Ansible and Terraform
+- [Papersmith](https://github.com/LIAUNAL/papersmith-ai): six merged [security fixes](https://github.com/LIAUNAL/papersmith-ai/pulls?q=is%3Apr+is%3Amerged+author%3AAndresCdo), and co-author of the [arXiv paper](https://arxiv.org/abs/2612.04686)
+- [kan-rust](https://github.com/AndresCdo/kan-rust): correctness-first Kolmogorov-Arnold Networks in Rust, with tests and CI
+- [ansible-provisioning-kit](https://github.com/AndresCdo/ansible-provisioning-kit): Ansible roles for container runtimes, Jenkins, cloud CLIs and hardening
+- [gcp-k8s-automation](https://github.com/AndresCdo/gcp-k8s-automation): practice project, Kubernetes on GCP with Terraform and Ansible
 
-## Looking for
+## Stack
 
-Remote DevOps / platform / full-stack roles. Let's talk: [LinkedIn](https://www.linkedin.com/in/andrescdo/)
+Java · Python · Bash · SQL · Docker · Podman · Kubernetes · Helm · GitHub Actions · Jenkins · Terraform · Ansible · Linux · GCP
+
+## Education
+
+Computer Science student at Universidad Nacional de Colombia (Manizales)
